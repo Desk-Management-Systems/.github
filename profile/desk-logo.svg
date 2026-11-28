@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#111418"/>
+  <!-- D built from a sheet with a folded top-right corner -->
+  <path d="M136 112 H272 L376 216 V296 A104 104 0 0 1 272 400 H136 Z" fill="#00D8FF"/>
+  <path d="M272 112 V216 H376 Z" fill="#7BEBFF"/>
+  <path d="M200 176 H256 A72 72 0 0 1 312 232 V280 A56 56 0 0 1 256 336 H200 Z" fill="#111418"/>
+</svg>
