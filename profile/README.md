@@ -59,10 +59,17 @@ loyalty and rewards, and an admin portal over all of it.
 - **Automate the routine, keep people on decisions.** Imposition, print routing and customer messages run on their own; people approve.
 - **Own the whole stack.** Our services, our data, and our hardware integrations.
 
-## Tech stack
+### Tech stack
 
-Go · Flutter · TypeScript · Node.js · Next.js · Python · PostgreSQL · Redis · RabbitMQ · Keycloak · Docker · Raspberry Pi
-(shown as coloured badges in the file)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Node.js](https://img.shields.io/node/v-lts/:packageName)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ---
 
