@@ -3,44 +3,67 @@
 </p>
 
 <p align="center">
-  <b>Software that runs a print shop — from the customer's file to the finished book.</b>
+  <b>A family of connected products for printing, retail and the money between them.</b><br/>
+  <sub>Production software · Self-service kiosks · Investor-funded stock · Delivery · One shared identity and wallet</sub>
 </p>
 
 ---
 
-**Desk Management Systems** builds the in-house platform behind modern print and polygraphy production.
-One unified system covers every step: taking the order, preparing the file, imposing and printing it,
-finishing, and handing it to the customer — at the counter, through a self-service kiosk, or by delivery.
+We build the software a modern print and retail business runs on: what staff use on the shop floor,
+what customers use on their phones and at the kiosk, and the shared services underneath that connect them.
+Every product is ours end to end, from the database to the printer.
 
-### What we build
+## Our products
 
-| | |
-|---|---|
-| 🖥️ **Desk Management** | Desktop and mobile app for staff: orders, production stages, print queues, cash, HR and reports |
-| 📄 **Pre-press engine** | Automatic imposition for every binding type, PDF checks and AI-assisted file preparation |
-| 🖨️ **Print agents** | Send jobs straight to the printers on the floor and track them as they print |
-| 🏪 **Self-service kiosk** | Customers upload, pay and print on their own |
-| 📱 **Customer app** | Order, pay online, track progress and get notified when it's ready |
-| 🚚 **Delivery service** | Event-driven courier logistics: job pool, claim, hand-off |
-| 💳 **Central Hub** | Ledger, wallets, loyalty and rewards shared across all products |
+### 🏭 Desk Management — print production
+The operating system for a print and polygraphy shop. Orders, production stages, cash and HR,
+on Windows, Android and iOS, with live updates everywhere.
+Comes with a pre-press engine that imposes every binding type automatically and prepares
+customer PDFs with AI, plus Linux **print agents** that drive the printers on the floor.
 
-### How we work
+### 🖨️ Desk Kiosk — self-service printing
+Walk up, upload, pay, print. A customer app for documents and payment by wallet, card,
+Apple Pay or Google Pay, a manager dashboard, and Raspberry Pi controllers that run the kiosk printers.
 
-- **One system, not many** — every product shares one backend, one set of permissions and live updates over WebSockets.
-- **Automate the boring parts** — imposition, print batching and customer messages happen on their own; people make the decisions.
-- **Built for the shop floor** — fast screens, QR codes on every job, works on Windows, Android and iOS.
+### 📈 Desk Invest — investor-funded stock
+Investors fund a shop's supply request, the goods arrive, and each sale is split between investor and shop.
+Includes a web portal for shop owners, investors and suppliers, a point-of-sale system and a mobile app.
 
-### Tech stack
+### 🚚 Desk Delivery — logistics
+An event-driven courier service: jobs go into a pool, couriers claim them, and each hand-off is tracked
+until the parcel reaches the customer.
 
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+### 🔐 Central Hub — the shared layer
+One account, one wallet across every product: single sign-on, a double-entry ledger, wallets,
+loyalty and rewards, and an admin portal over all of it.
+
+## How it fits together
+
+        Customers                              Staff
+  Kiosk app · Customer app · Web        Desk Management · Admin portal
+              │                                    │
+              └──────────────┬─────────────────────┘
+                             ▼
+     Desk Management · Desk Kiosk · Desk Invest · Desk Delivery
+                             │
+                             ▼
+       Central Hub — sign-on · ledger · wallets · loyalty
+                             │
+                             ▼
+          Print agents · kiosk controllers · printers
+
+## Principles
+
+- **One customer, one account.** Sign in once and use the same wallet everywhere.
+- **Live, not refreshed.** Screens update the moment something changes.
+- **Automate the routine, keep people on decisions.** Imposition, print routing and customer messages run on their own; people approve.
+- **Own the whole stack.** Our services, our data, and our hardware integrations.
+
+## Tech stack
+
+Go · Flutter · TypeScript · Node.js · Next.js · Python · PostgreSQL · Redis · RabbitMQ · Keycloak · Docker · Raspberry Pi
+(shown as coloured badges in the file)
 
 ---
 
-<p align="center"><sub>Made in Baku 🇦🇿</sub></p>
+<p align="center"><sub>Made in Azerbaijan 🇦🇿</sub></p>
