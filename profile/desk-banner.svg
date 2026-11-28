@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320">
+  <rect width="960" height="320" fill="#111418"/>
+  <g transform="translate(64,40) scale(0.47)">
+    <path d="M136 112 H272 L376 216 V296 A104 104 0 0 1 272 400 H136 Z" fill="#00D8FF"/>
+    <path d="M272 112 V216 H376 Z" fill="#7BEBFF"/>
+    <path d="M200 176 H256 A72 72 0 0 1 312 232 V280 A56 56 0 0 1 256 336 H200 Z" fill="#111418"/>
+  </g>
+  <text x="300" y="168" font-family="Helvetica Neue, Arial, sans-serif" font-size="96" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Desk</text>
+  <text x="304" y="228" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="500" fill="#00D8FF" letter-spacing="6">MANAGEMENT SYSTEMS</text>
+</svg>
